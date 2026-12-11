@@ -1,0 +1,16 @@
+[market]
+exchange = "binance_spot"
+rest_base_url = "https://api.binance.com"
+ws_base_url = "wss://stream.binance.com:9443"
+
+# BTCUSDT = mega-cap, ultra-tight spread (usually 1 tick), deep book
+# LINKUSDT = mid-cap contrast with thinner depth and wider dynamic spread
+symbols = ["BTCUSDT", "LINKUSDT"]
+
+[stream]
+depth_update_speed = "100ms"
+snapshot_limit = 1000
+
+[storage]
+raw_dir = "data/raw"
+processed_dir = "data/processed"

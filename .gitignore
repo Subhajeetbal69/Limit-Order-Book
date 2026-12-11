@@ -1,0 +1,24 @@
+# Python / uv
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+.pytest_cache/
+.ruff_cache/
+*.egg-info/
+dist/
+build/
+
+# Market data & large artifacts
+data/raw/
+data/processed/
+*.parquet
+*.jsonl.zst
+*.zst
+
+# Notebooks checkpoints
+.ipynb_checkpoints/
+
+# Environment
+.env
+.DS_Store
