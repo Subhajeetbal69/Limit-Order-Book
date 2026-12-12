@@ -1,8 +1,8 @@
 """Configuration loader for the LOB research pipeline."""
 
+import tomllib
 from dataclasses import dataclass
 from pathlib import Path
-import tomllib
 
 
 @dataclass(frozen=True)
